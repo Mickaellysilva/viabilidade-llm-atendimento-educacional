@@ -4,7 +4,7 @@ Estudo de viabilidade técnica, análise de riscos (LGPD), governança e experim
 
 ---
 
-## Resumo do Caso e Objetivo
+##  Resumo do Caso e Objetivo
 
 Uma instituição de ensino digital recebe milhares de mensagens mensais de estudantes sobre temas variados, como matrícula, documentos, pagamentos, calendário acadêmico, revisão de notas, acesso ao ambiente virtual e solicitações administrativas.
 
@@ -23,12 +23,12 @@ O objetivo deste projeto não é construir o sistema final, mas realizar uma an�
 
 ## Artefatos Principais da Entrega
 
-- [Memorando Técnico Completo (`MEMORANDO_TECNICO.md`)](./MEMORANDO_TECNICO.md) — Documento executivo principal contendo a decomposição do problema, análise comparativa, evolução dos prompts, critérios de avaliação, matriz de testes, avaliação de riscos/LGPD e recomendação final à direção.
-- [Vídeo de Apresentação Executiva (YouTube - Não - Listado)]([INSIRA_AQUI_O_LINK_DO_YOUTUBE]) — Demonstração prática de até 5 minutos, cobrindo o problema, comparação técnica, execução dos experimentos, evidências de acerto e falha e decisão final.
+-  [Memorando Técnico Completo (`MEMORANDO_TECNICO.md`)](./MEMORANDO_TECNICO.md) — Documento executivo principal contendo a decomposição do problema, análise comparativa, evolução dos prompts, critérios de avaliação, matriz de testes, avaliação de riscos/LGPD e recomendação final à direção.
+-  [Vídeo de Apresentação Executiva (YouTube - Não Listado)]([INSIRA_AQUI_O_LINK_DO_YOUTUBE]) — Demonstração prática de até 5 minutos, cobrindo o problema, comparação técnica, execução dos experimentos, evidências de acerto e falha e decisão final.
 
 ---
 
-## Estrutura do Repositório
+##  Estrutura do Repositório
 
 ```text
 viabilidade-llm-atendimento-educacional/
@@ -47,7 +47,7 @@ Nota: Caso os prompts e as tabelas de teste sejam mantidos diretamente no `MEMOR
 
 ---
 
-## Ferramentas Utilizadas
+##  Ferramentas Utilizadas
 
 - Modelos e interfaces de teste: Google Gemini, ChatGPT ou Claude (informar os modelos efetivamente utilizados).
 - Controle de versão: Git e GitHub, com utilização de tags/releases (`p1-basico`, `p1-intermediario` e `p1-avancado`).
@@ -56,7 +56,7 @@ Nota: Caso os prompts e as tabelas de teste sejam mantidos diretamente no `MEMOR
 
 ---
 
-## Como Reproduzir os Experimentos
+##  Como Reproduzir os Experimentos
 
 Todos os testes foram conduzidos exclusivamente com mensagens fictícias e anonimizadas, respeitando as diretrizes de privacidade e proteção de dados.
 
@@ -67,7 +67,7 @@ Todos os testes foram conduzidos exclusivamente com mensagens fictícias e anoni
 
 ---
 
-## Evolução Incremental (Tags / Releases)
+##  Evolução Incremental (Tags / Releases)
 
 O histórico deste repositório reflete a construção progressiva da análise em três marcos:
 
@@ -77,11 +77,11 @@ O histórico deste repositório reflete a construção progressiva da análise e
 
 ---
 
-## 👤 Autor
+##  Autor
 
-Mickaelly da Silva Costa 
+[Mickaelly da Silva Costa]
 
-- LinkedIn: [Mickaelly Silva](https://www.linkedin.com/in/mickaellys/)
+- LinkedIn: [Mickaelly silva](https://www.linkedin.com/in/mickaellys/)
 - GitHub: [Mickaellysilva](https://github.com/Mickaellysilva)
 
 ---
