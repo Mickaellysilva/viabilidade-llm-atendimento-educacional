@@ -130,12 +130,11 @@ Antes da execução dos testes, foram definidos os seguintes critérios objetivo
 ---
 
 ## 11. Uso de IA no Desenvolvimento
-- **Ferramenta utilizada:** *[Ex.: Google Gemini]*
-- **Tarefa delegada:** Apoio na estruturação inicial do documento e decomposição das atividades.
-- **Resultado aproveitado:** Estrutura de tabelas e template do prompt v1.
-- **Correções ou adaptações realizadas:** *[Descrever o que você ajustou]*
-- **Forma de verificação:** *[Descrever como validou os testes]*
-
+- **Ferramenta utilizada:** Google Gemini
+- **Tarefa delegada:** Apoio na estruturação inicial do documento, decomposição das atividades e revisão da tabela de testes.
+- **Resultado aproveitado:** Estrutura de seções/tabelas do memorando.
+- **Correções ou adaptações realizadas:** Remoção dos casos do Nível Intermediário que estavam misturados na tabela do Nível Básico e ajuste das colunas de resultado esperado/obtido.
+- **Forma de verificação:** Execução manual dos 3 casos de teste em conversas separadas com a IA, conferindo se a saída respeitava a lista de categorias permitidas, o formato solicitado e a regra de contingência (`Indefinido`).
 ---
 
 ## 12. Reflexão Final
