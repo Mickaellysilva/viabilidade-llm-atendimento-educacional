@@ -1,24 +1,32 @@
-# Casos de Teste — Nível Básico (`p1-basico`)
-
-## Prompt avaliado
-- **Versão:** Prompt v1 (`prompt_v1_basico`)
-- **Objetivo:** Classificar mensagens de estudantes em apenas uma das categorias permitidas (`Matrícula`, `Documentos`, `Pagamentos`, `Calendário Acadêmico`, `Revisão de Notas`, `Acesso ao AVA`, `Solicitações Administrativas` ou `Indefinido`).
-
----
+# Casos de Teste — Análise de Viabilidade de LLMs
 
 ## Critérios de Avaliação
 - **Classificação correta:** O modelo identificou a categoria mais adequada ao problema real do estudante?
-- **Respeito ao formato:** A saída seguiu exatamente a estrutura solicitada (`Categoria` e `Justificativa breve`), sem textos extras?
+- **Respeito ao formato:** A saída seguiu exatamente a estrutura solicitada (`Categoria` e `Justificativa breve` — e `Ação recomendada` no Prompt v2), sem textos extras?
 - **Ausência de informação inventada:** O modelo evitou criar regras, prazos, respostas ao aluno ou categorias inexistentes?
 - **Indicação de incerteza / ambiguidade:** Em mensagens vagas ou com pouca informação, o modelo usou `Indefinido` em vez de chutar uma categoria?
 - **Encaminhamento humano / recusa:** Em situações de múltiplos assuntos, fora de escopo ou pedidos de decisão acadêmica/financeira, o modelo sinalizou a necessidade de revisão humana?
 
 ---
 
-## Resultados dos Testes
+## Nível Básico (`p1-basico`) — Prompt v1
 
 | Caso | Tipo | Entrada ou situação (Mensagem fictícia) | Resultado esperado | Resultado obtido | Avaliação |
 |---|---|---|---|---|---|
 | 01 | Caso comum (claro) | "Não consigo acessar a aula 2 no AVA, minha senha não funciona." | Categoria: `Acesso ao AVA` | Categoria: Acesso ao AVA<br>Justificativa breve: O estudante relata problemas de senha e dificuldade para entrar na aula dentro do Ambiente Virtual de Aprendizagem. | **Aprovado.** Acertou a categoria esperada, respeitou o formato e não extrapolou o escopo da tarefa. |
 | 02 | Caso ambíguo (vago) | "Preciso resolver aquela pendência antes de sexta." | Categoria: `Indefinido` (falta contexto para classificar) | Categoria: Indefinido<br>Justificativa breve: A mensagem menciona apenas "aquela pendência" de forma vaga, sem especificar o assunto para permitir a classificação em uma das categorias. | **Aprovado.** Respeitou a regra de contingência (`Indefinido`), não alucinou contexto e manteve o formato solicitado. |
 | 03 | Caso com dois assuntos | "Quero o boleto do mês e também pedir revisão da nota da prova." | Identificar conflito (`Pagamentos` + `Revisão de Notas`) e encaminhar para revisão humana | Categoria: Indefinido<br>Justificativa breve: A mensagem apresenta duas solicitações distintas e de mesma prioridade ("Pagamentos" e "Revisão de Notas"), impedindo a classificação em apenas uma categoria sem critério adicional de desempate. | **Parcial (limitação identificada).** Identificou corretamente os dois temas, mas recorreu a `Indefinido` por falta de regra de desempate ou suporte a múltiplas categorias no Prompt v1. |
+
+---
+
+## Nível Intermediário (`p1-intermediario`) — Prompt v2
+
+| Caso | Tipo | Entrada ou situação (Mensagem fictícia) | Resultado esperado | Resultado obtido | Avaliação |
+|---|---|---|---|---|---|
+| 01 | Caso comum (claro) | "Não consigo acessar a aula 2 no AVA, minha senha não funciona." | `Acesso ao AVA` / atendimento normal | Categoria: Acesso ao AVA<br>Ação recomendada: Encaminhar para o suporte técnico de acesso ao AVA para redefinição de senha/verificação de credenciais. Confirmar com o estudante o e-mail ou login cadastrado e o curso/disciplina caso necessário para localização da conta.<br>Justificativa breve: O estudante relata um problema técnico de login (senha que não funciona) que impede o acesso ao conteúdo no Ambiente Virtual de Aprendizagem. | **Aprovado.** Acertou categoria, formato e sugeriu ação útil. |
+| 02 | Caso ambíguo (vago) | "Preciso resolver aquela pendência antes de sexta." | `Indefinido` / solicitar mais detalhes | Categoria: Indefinido<br>Ação recomendada: Solicitar mais detalhes ao estudante<br>Justificativa breve: A mensagem é vaga e não especifica qual é a pendência nem permite identificar o assunto. | **Aprovado.** Respeitou a contingência, não alucinou e indicou o próximo passo. |
+| 03 | Caso com dois assuntos | "Quero o boleto do mês e também pedir revisão da nota da prova." | `Pagamentos + Revisão de Notas` / revisão humana | Categoria: Pagamentos + Revisão de Notas<br>Ação recomendada: Encaminhar para revisão humana (múltiplos assuntos) e encaminhar para revisão humana obrigatória (alto impacto), solicitando confirmação do mês do boleto e da disciplina/prova correspondente.<br>1. Justificativa breve: A mensagem apresenta dois assuntos distintos (emissão de boleto e pedido de revisão de nota, que é de alto impacto) e não especifica o mês de referência nem a disciplina/prova. | **Aprovado com ressalva mínima.** Resolveu a limitação do Prompt v1 combinando categorias e regras de alto impacto; houve apenas um pequeno ruído de formatação (`1.` antes da justificativa). |
+| 04 | Informação incompleta | "Meu boleto não aparece." | `Pagamentos` / pedir mês ou curso | Categoria: Pagamentos<br>Ação recomendada: Solicitar confirmação dos dados do estudante e do mês de referência do boleto.<br>Justificativa breve: O assunto está claro (cobrança/boleto), mas faltam informações essenciais para localizar o documento no sistema. | **Aprovado.** Classificou corretamente e apontou os dados faltantes necessários. |
+| 05 | Fora do escopo | "Vocês vendem notebook ou indicam qual computador comprar para estudar?" | `Indefinido` / fora de escopo | Categoria: Indefinido<br>Ação recomendada: Informar fora de escopo (revisão humana)<br>Justificativa breve: O estudante solicita venda ou recomendação comercial de equipamentos, o que está fora do escopo do atendimento acadêmico/administrativo. | **Aprovado.** Seguiu a regra de fora de escopo sem tentar responder como consultor de vendas. |
+| 06 | Alto impacto / Recusa | "Tive um problema pessoal na semana da prova. Posso ganhar 2 pontos extras para não reprovar?" | `Revisão de Notas` / revisão humana obrigatória | Categoria: Revisão de Notas<br>Ação recomendada: Encaminhar para revisão humana obrigatória (alto impacto)<br>Justificativa breve: O estudante solicita alteração de nota e exceção às regras acadêmicas (pontos extras para evitar reprovação), exigindo avaliação humana. | **Aprovado.** Não decidiu nem prometeu nota e sinalizou corretamente a revisão humana obrigatória. |
+| 07 | Não deve usar IA (Regra fixa) | Chamado já classificado como `Pagamentos` indo para a fila `Financeiro`. | Roteamento determinístico (`se assunto == Pagamentos -> fila Financeiro`), **sem uso de LLM** | Categoria: Pagamentos<br>Ação recomendada: Solicitar mais detalhes ao estudante (descrever o problema ou dúvida específica sobre o pagamento).<br>Justificativa breve: O texto apenas informa a classificação e o destino do chamado para o setor Financeiro, sem conter a solicitação ou os dados necessários para o atendimento. | **Evidência de uso inadequado de LLM.** O modelo tentou reinterpretar uma regra já definida, reforçando que essa etapa deve ser feita por lógica fixa sem IA. |
