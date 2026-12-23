@@ -102,7 +102,6 @@ O histórico do repositório organiza o progresso do projeto em três marcos:
 
 - **LinkedIn:** [Mickaelly Silva](https://www.linkedin.com/in/mickaellys/)
 - **GitHub:** [Mickaellysilva](https://github.com/Mickaellysilva)
-- **Repositório:** `[INSIRA_AQUI_O_LINK_DO_REPOSITORIO_GITHUB]`
 
 ---
 
