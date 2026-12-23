@@ -83,6 +83,9 @@ Justificativa breve: <uma frase curta explicando o motivo>
 
 Mensagem do estudante:
 "{{INSIRA_AQUI_A_MENSAGEM_FICTICIA}}"
+```
+
+---
 
 ## 6. Critérios e Casos de Teste
 
@@ -135,7 +138,8 @@ Antes da execução dos testes, foram definidos os seguintes critérios objetivo
 - **Resultado aproveitado:** Estrutura de seções/tabelas do memorando.
 - **Correções ou adaptações realizadas:** Remoção dos casos do Nível Intermediário que estavam misturados na tabela do Nível Básico e ajuste das colunas de resultado esperado/obtido.
 - **Forma de verificação:** Execução manual dos 3 casos de teste em conversas separadas com a IA, conferindo se a saída respeitava a lista de categorias permitidas, o formato solicitado e a regra de contingência (`Indefinido`).
---- 
+
+---
 
 ## 12. Reflexão Final
 *(Preencher no Nível Avançado.)*
