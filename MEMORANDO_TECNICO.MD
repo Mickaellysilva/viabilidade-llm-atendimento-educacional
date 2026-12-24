@@ -281,7 +281,7 @@ Recomenda-se um **piloto pequeno, controlado e de baixo risco**, operando em mod
 
 - **Ferramenta utilizada:** Google Gemini.
 - **Tarefa delegada:** Apoio na organização das seções do memorando, rascunho inicial das versões de prompt (`v1`, `v2` e `v3`), formatação de tabelas de testes e revisão de clareza textual.
-- **Resultado aproveitado:** Estrutura geral do documento, propostas de redação para os prompts e consolidação das tabelas comparativas.
+- **Resultado aproveitado:** Estrutura geral do documento, propostas de redação para os prompts.
 - **Correções ou adaptações realizadas:** Separação explícita entre regras determinísticas e uso de LLM, registro de falhas de formatação e paráfrase, inclusão do teste de indução (Caso 08).
 - **Forma de verificação:** Execução manual dos casos de teste em conversas separadas com dados fictícios, conferindo categorias permitidas, formato de saída, contingências e bloqueio de decisões não autorizadas.
 
