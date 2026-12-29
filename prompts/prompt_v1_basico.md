@@ -1,13 +1,11 @@
 
 # Prompt v1 — Nível Básico (p0-basico)
 
----
 
 ## Objetivo
 
 Classificar mensagens de estudantes em uma única categoria permitida, identificando o assunto principal da solicitação.
 
----
 
 ## Template do Prompt
 
