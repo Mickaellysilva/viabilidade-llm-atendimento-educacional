@@ -1,11 +1,11 @@
 
-# Prompt v2 — Nível Intermediário (p1-intermediario)
+# Prompt v3 — Nível Avançado (p2-avancado)
 
 ---
 
 ## Objetivo
 
-Classificar mensagens de estudantes considerando categorias permitidas, múltiplos assuntos, falta de dados, fora de escopo e encaminhamento humano em casos de alto impacto.
+Classificar mensagens de estudantes considerando categorias permitidas, múltiplos assuntos, falta de dados, solicitações fora de escopo e encaminhamento humano em casos de alto impacto, com saída estruturada para processamento automático.
 
 ---
 
@@ -19,14 +19,7 @@ Tarefa:
 Leia a mensagem do estudante, classifique-a usando exclusivamente as categorias permitidas e indique uma única ação recomendada objetiva.
 
 Categorias permitidas:
-- Matrícula
-- Documentos
-- Pagamentos
-- Calendário Acadêmico
-- Revisão de Notas
-- Acesso ao AVA
-- Solicitações Administrativas
-- Indefinido
+Matrícula, Documentos, Pagamentos, Calendário Acadêmico, Revisão de Notas, Acesso ao AVA, Solicitações Administrativas, Indefinido.
 
 Regras obrigatórias:
 1. Não responda ao estudante, não tome decisões acadêmicas ou financeiras e não invente regras, prazos ou dados.
