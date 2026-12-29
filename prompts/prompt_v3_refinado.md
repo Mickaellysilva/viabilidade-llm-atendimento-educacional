@@ -1,12 +1,13 @@
 
 # Prompt v3 — Nível Avançado (p2-avancado)
 
-
+---
 
 ## Objetivo
 
 Classificar mensagens de estudantes considerando categorias permitidas, múltiplos assuntos, falta de dados, solicitações fora de escopo e encaminhamento humano em casos de alto impacto, com saída estruturada para processamento automático.
 
+---
 
 ## Template do Prompt
 
@@ -39,3 +40,4 @@ Justificativa breve: <uma frase curta explicando o motivo>
 Mensagem do estudante:
 "{{INSIRA_AQUI_A_MENSAGEM_FICTICIA}}"
 ```
+ 
