@@ -7,7 +7,6 @@
 
 Classificar mensagens de estudantes considerando categorias permitidas, múltiplos assuntos, falta de dados, solicitações fora de escopo e encaminhamento humano em casos de alto impacto, com saída estruturada para processamento automático.
 
----
 
 ## Template do Prompt
 
