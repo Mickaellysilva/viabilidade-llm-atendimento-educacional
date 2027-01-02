@@ -40,7 +40,7 @@ Mensagem do estudante (texto livre / dados fictícios)
 
 ## Artefatos Principais da Entrega
 
-- **[Memorando Técnico Completo (`MEMORANDO_TECNICO.md`)](./MEMORANDO_TECNICO.md)** — Documento principal com decomposição do problema, análise de funcionalidades, limitações de LLMs, evolução dos prompts (`v1`, `v2` e `v3`), critérios e casos de teste (01 a 08), riscos/LGPD e mitigação, recomendações por funcionalidade, plano de piloto, histórico por nível, uso de IA e reflexão final.
+- **[Memorando Técnico Completo (`MEMORANDO_TECNICO.md`)](./MEMORANDO_TECNICO.MD)** — Documento principal com decomposição do problema, análise de funcionalidades, limitações de LLMs, evolução dos prompts (`v1`, `v2` e `v3`), critérios e casos de teste (01 a 08), riscos/LGPD e mitigação, recomendações por funcionalidade, plano de piloto, histórico por nível, uso de IA e reflexão final.
 - **[Vídeo de Apresentação Executiva (YouTube)](https://www.youtube.com/watch?v=_vgt9TutQAM)** — Apresentação objetiva cobrindo o problema, comparação com soluções sem IA, experimentos, falhas observadas e decisão final.
 ---
 
