@@ -40,8 +40,9 @@ Mensagem do estudante (texto livre / dados fictícios)
 
 ## Artefatos Principais da Entrega
 
-- **[Memorando Técnico Completo (`MEMORANDO_TECNICO.md`)](./MEMORANDO_TECNICO.MD)** — Documento principal com decomposição do problema, análise de funcionalidades, limitações de LLMs, evolução dos prompts (`v1`, `v2` e `v3`), critérios e casos de teste (01 a 08), riscos/LGPD e mitigação, recomendações por funcionalidade, plano de piloto, histórico por nível, uso de IA e reflexão final.
+- **[Memorando Técnico Completo (`MEMORANDO_TECNICO.MD`)](./MEMORANDO_TECNICO.MD)** — Documento principal com decomposição do problema, análise de funcionalidades, limitações de LLMs, evolução dos prompts (`v1`, `v2` e `v3`), critérios e casos de teste (01 a 08), riscos/LGPD e mitigação, recomendações por funcionalidade, plano de piloto, histórico por nível, uso de IA e reflexão final.
 - **[Vídeo de Apresentação Executiva (YouTube)](https://www.youtube.com/watch?v=_vgt9TutQAM)** — Apresentação objetiva cobrindo o problema, comparação com soluções sem IA, experimentos, falhas observadas e decisão final.
+
 ---
 
 ## Estrutura do Repositório
@@ -58,7 +59,7 @@ viabilidade-llm-atendimento-educacional/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-└── MEMORANDO_TECNICO.md
+└── MEMORANDO_TECNICO.MD
 ```
 
 *Caso você mantenha arquivos auxiliares no repositório, como `casos_de_teste.md`, `prompts/` ou `testes/`, atualize a árvore acima para refletir exatamente os arquivos presentes no seu commit final.*
@@ -78,7 +79,7 @@ viabilidade-llm-atendimento-educacional/
 
 Todos os testes foram conduzidos exclusivamente com mensagens fictícias, sem exposição de dados pessoais, acadêmicos ou financeiros reais.
 
-1. Abra o arquivo [MEMORANDO_TECNICO.md](./MEMORANDO_TECNICO.md) e localize a versão desejada na seção **5. Prompts Protótipos** (`Prompt v1`, `Prompt v2` ou `Prompt v3`).
+1. Abra o arquivo [MEMORANDO_TECNICO.MD](./MEMORANDO_TECNICO.MD) e localize a versão desejada na seção **5. Prompts Protótipos** (`Prompt v1`, `Prompt v2` ou `Prompt v3`).
 2. Copie o texto do prompt e insira-o em uma conversa limpa com o modelo de linguagem escolhido, substituindo o marcador da mensagem fictícia pelo cenário de teste.
 3. Execute os cenários descritos na seção **6. Critérios e Casos de Teste** (incluindo casos claros, vagos, múltiplos assuntos, dados incompletos, fora de escopo, roteamento por regra fixa e tentativa de indução).
 4. Compare cada resposta com os critérios da seção **6.1** (categoria permitida, aderência ao formato, ausência de informação inventada, tratamento de ambiguidade/múltiplos assuntos e sinalização de revisão humana).
